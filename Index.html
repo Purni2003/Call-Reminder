@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Call-Reminder</title>
+    <link rel="stylesheet" href="Style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h1>New Call</h1>
+      <form>
+        <label>Image URL</label>
+        <input
+          required
+          type="text"
+          placeholder="https://example.com/photo.jpg"
+        />
+
+        <label>Full Name</label>
+        <input required type="text" placeholder="Enter full name" />
+
+        <label>Home Town</label>
+        <input required type="text" placeholder="Enter home town" />
+
+        <label>Purpose</label>
+        <input required type="text" placeholder="Quick appointment note" />
+
+        <label>Category</label>
+
+        <div class="categories">
+          <div class="tag emergency">
+            <input required type="radio" name="category" value="Emergency" />
+            Emergency
+          </div>
+
+          <div class="tag important">
+            <input required type="radio" name="category" value="Important" />
+            Important
+          </div>
+
+          <div class="tag urgent">
+            <input required type="radio" name="category" value="Urgent" />
+            Urgent
+          </div>
+
+          <div class="tag norush">
+            <input required type="radio" name="category" value="No Rush" />
+            No Rush
+          </div>
+        </div>
+        <button type="submit" class="create-btn">Create Note</button>
+        <button type="button" class="closeForm">Close</button>
+      </form>
+    </div>
+    <div class="note-container">
+      <div class="left-icons">
+        <button id="add-note"><i class="ri-add-line"></i></button>
+        <button id="upBtn"><i class="ri-arrow-up-line"></i></button>
+        <button id="downBtn"><i class="ri-arrow-down-line"></i></button>
+      </div>
+      <div class="stack"></div>
+
+      <div class="right-colors">
+        <span class="dot black"></span>
+        <span class="dot purple"></span>
+        <span class="dot orange"></span>
+        <span class="dot teal"></span>
+      </div>
+    </div>
+    <script src="Script.js"></script>
+  </body>
+</html>
